@@ -579,7 +579,7 @@ var PAGES={
   +'<h2 class="sec" style="margin-top:44px">Other services</h2><div class="grid g4">'+SERVICES.filter(function(s){return s.slug!==svc.slug}).slice(0,4).map(function(s){return '<article class="card"><h2>'+s.name+'</h2><p>'+s.short+'</p><a href="/service/'+s.slug+'" data-nav>Learn more →</a></article>'}).join("")+'</div>'
   +'<h2 class="sec" style="margin-top:44px">Where we work</h2>'+suburbChips(SUBURBS.slice(0,18),true)+viewAll36()+'</div></section>';
  },
- suburb:function(name){ var s=slug(name); setMeta("Car Removal "+name+" | CBD Scrap Car Removal", "Free towing & an instant cash offer for scrap car removal in "+name+", Perth. Cars, trucks, machinery, boats & caravans. Call "+PHONE_DISP+".", "/suburb/"+s);
+ suburb:function(name){ var s=slug(name); setMeta("Car Removal "+name+" | Cash for Cars, Scrap Car Removal & Free Towing Perth", "Free towing & an instant cash offer for car removal and cash for cars in "+name+", Perth. Scrap car removal in any condition for cars, trucks, 4x4s, vans, buses, machinery, boats, caravans, mining machinery and scrap metals. Call CBD Scrap Car Removal on "+PHONE_DISP+".", "/suburb/"+s);
   var isEast = name==="East Perth";
   var nearby = SUBURBS.filter(function(n){return n!==name}).slice(0,10);
   var html='<div class="pagehero"><div class="wrap"><div class="crumb"><a href="/" data-nav>Home</a> › <a href="/locations" data-nav>Locations</a> › '+name+'</div><h1>Car Removal <em>'+name+'</em></h1><p class="lead">Free towing, an instant cash offer and fast, eco-friendly removal in '+SUB_NOTES[name]+'.</p><a class="btn btn-gold" href="'+PHONE_TEL+'" style="margin-right:8px">Call '+PHONE_DISP+'</a><button class="btn btn-outline" data-quote type="button">Request a Quote</button></div></div>'
